@@ -2,7 +2,7 @@
 
 **ShizPhone** is the Android phone companion for **ShizMan**. It sends games, APK files, archives and whole game folders to a VR headset over Wi-Fi.
 
-Current version: **1.0**.
+Current version: **1.1**.
 
 ## Features
 
