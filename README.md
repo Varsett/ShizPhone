@@ -16,7 +16,8 @@ Current version: **1.1**.
 - Show whether the headset is connected and warn if it is not charging.
 - Install the received game automatically when requested.
 - Let several phones connect to one headset while only one transfers at a time.
-- Work in Russian and English, with built-in help.
+- Settings with automatic update checks from GitHub and a manual “Check for updates” action.
+- Work in Russian and English, with the language switch and built-in help in Settings.
 
 ## How it works
 
